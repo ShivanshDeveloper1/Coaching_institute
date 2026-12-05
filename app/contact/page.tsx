@@ -122,9 +122,9 @@ export default function ContactPage() {
               className="mt-8 space-y-5"
             >
               {[
-                { label: "Location", value: "Gurugram, Haryana" },
+                { label: "Location", value: "5th floor sapphire mall sec-49 Gurugram, Haryana" },
                 { label: "Teacher", value: "Dheeraj Sir" },
-                { label: "Phone", value: "+91 98765 43210", href: "tel:+919876543210" },
+                { label: "Phone", value: "+91 9555972827", href: "tel:+91 9555972827" },
                 {
                   label: "Email",
                   value: "admissions@conceptinsolution.com",

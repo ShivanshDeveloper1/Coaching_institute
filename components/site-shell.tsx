@@ -373,7 +373,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
               <ul className="space-y-3 text-sm">
                 <li className="flex items-start gap-2.5 text-white/85 font-medium">
                   <MapPin className="w-4 h-4 text-[var(--green-500)] flex-shrink-0 mt-0.5" />
-                  <span>Sector 14 / DLF Phase, Gurugram, Haryana</span>
+                  <span>5th floor sapphire mall sec-49 Gurugram, Haryana</span>
                 </li>
                 <li>
                   <a 
@@ -381,7 +381,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
                     className="flex items-center gap-2.5 font-bold text-white hover:text-[var(--green-300)] transition-colors"
                   >
                     <Phone className="w-4 h-4 text-[var(--green-500)] flex-shrink-0" />
-                    <span>+91 98765 43210</span>
+                    <span>+91 9555972827, 836829559</span>
                   </a>
                 </li>
                 <li>

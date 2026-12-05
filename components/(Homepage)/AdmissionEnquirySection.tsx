@@ -75,7 +75,7 @@ export default function AdmissionEnquirySection() {
                   <input
                     id="phone"
                     type="tel"
-                    placeholder="+91 98765 43210"
+                    placeholder="+91 9555972827"
                     className="w-full rounded-xl border border-white/20 bg-white/10 px-4 py-3.5 text-base text-white placeholder:text-white/40 backdrop-blur-sm transition-all duration-200 focus:border-[#a8f0b0] focus:bg-white/20 focus:outline-none focus:ring-4 focus:ring-[#a8f0b0]/20"
                   />
                 </div>

@@ -684,7 +684,7 @@ export default function CoursesPage() {
                 href="tel:+919876543210"
                 className="inline-flex items-center justify-center px-7 py-4 rounded-full font-bold text-sm sm:text-base border border-white/30 text-white bg-white/5 hover:bg-white/15 transition-all"
               >
-                Call +91 98765 43210
+                Call +91 9555972827
               </a>
             </div>
           </div>

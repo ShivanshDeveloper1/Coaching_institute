@@ -146,7 +146,7 @@ export const mockEnquiries: FirestoreEnquiry[] = [
   {
     id: "enquiry_1",
     name: "Arjun Verma",
-    phone: "+91 98765 43210",
+    phone: "+91 9555972827",
     email: "arjun@example.com",
     courseInterest: "Chemistry for IIT-JEE",
     message: "Interested in the JEE Chemistry batch and admission process.",
@@ -197,7 +197,7 @@ export const mockSiteSettings: FirestoreSiteSettings = {
   instituteName: "ConceptnSolution",
   teacherName: "Dheeraj Sir",
   experience: "15+ Years",
-  location: "Gurugram, Haryana",
+  location: "5th floor sapphire mall sec-49 Gurugram, Haryana",
   email: "admissions@conceptinsolution.com",
-  phone: "+91 98765 43210",
+  phone: "+91 9555972827",
 };

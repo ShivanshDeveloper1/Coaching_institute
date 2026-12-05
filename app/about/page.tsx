@@ -9,13 +9,13 @@ const aboutFaqs = [
   {
     question: "What is ConceptnSolution and where is it located?",
     answer:
-      "ConceptnSolution (Concept In Solution) is a premier academic coaching institute in Gurugram, Haryana, dedicated to helping students in Classes 9 to 12 achieve school board excellence (CBSE & ICSE) alongside strong preparation for IIT-JEE and NEET Chemistry.",
+      "ConceptnSolution (Concept In Solution) is a premier academic coaching institute in 5th floor sapphire mall sec-49 Gurugram, Haryana, dedicated to helping students in Classes 9 to 12 achieve school board excellence (CBSE & ICSE) alongside strong preparation for IIT-JEE and NEET Chemistry.",
   },
   {
     question: "Who leads the academic mentoring at ConceptnSolution?",
     answer:
       "All classes, curriculum planning, and academic mentoring are led by Dheeraj Sir, who has over 15+ years of teaching experience guiding school board toppers and competitive entrance exam aspirants.",
-  },
+  },  
   {
     question: "Why does ConceptnSolution focus on a target of 20 admissions?",
     answer:
